@@ -1,0 +1,17 @@
+# Generated files
+*.stl
+*.3mf
+*.gcode
+
+# OpenSCAD cache
+*.deps
+*.csg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*~
+*.swp
+*.bak
